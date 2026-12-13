@@ -31,7 +31,7 @@ def obtener_categoria_por_dial(dial):
     elif 1000 <= dial <= 1020:
         return "Portugal"
     elif 1021 <= dial <= 1100:
-        return "UK"
+        return "ReinoUnido"
     elif 1101 <= dial <= 1200:
         return "Francia"
     elif 1201 <= dial <= 1300:
@@ -39,13 +39,13 @@ def obtener_categoria_por_dial(dial):
     elif 1301 <= dial <= 1400:
         return "Alemania"
     elif 1401 <= dial <= 1500:
-        return "EUOccidental"
+        return "EuropaOccidental"
     elif 1501 <= dial <= 1600:
-        return "EUNorte"
+        return "EuropadelNorte"
     elif 1601 <= dial <= 1700:
-        return "EUCentral"
+        return "EuropaCentral"
     elif 1701 <= dial <= 1999:
-        return "EUOriental"
+        return "EuropaOriental"
     elif 2000 <= dial <= 2299:
         return "Norteamérica"
     elif 2300 <= dial <= 2499:
